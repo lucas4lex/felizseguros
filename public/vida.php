@@ -1,0 +1,25 @@
+<? include ("include/cabeca.php"); ?>
+
+<h1>Seguro de Vida</h1><hr />
+<p>O <strong>seguro de vida individual</strong> é uma forma de proteger você e sua família financeiramente em caso de imprevistos. É uma cobertura que garante um valor pré-determinado aos beneficiários, em caso de morte do segurado. Existem diversas opções de coberturas que podem ser contratadas no seguro de vida individual, como cobertura por morte natural ou acidental, invalidez total ou parcial por acidente ou doença, e doenças graves, como câncer, infarto e AVC. Essas coberturas podem ser contratadas de forma separada ou em conjunto.</p>
+<p>Os benefícios de contratar um seguro de vida individual são diversos. Em primeiro lugar, a garantia de proteção financeira aos seus dependentes em caso de falecimento ou invalidez pode trazer tranquilidade e segurança. Além disso, dependendo da cobertura contratada, o segurado pode contar com assistência 24 horas, como serviços de concierge, motorista particular e assistência domiciliar.</p>
+<p>Outra vantagem é a possibilidade de personalização da cobertura. É possível escolher as coberturas e valores de acordo com as necessidades e perfil do segurado, tornando o seguro mais adequado e acessível financeiramente. Adicionalmente, em alguns casos, a contratação de um seguro de vida individual pode ser uma forma de planejamento sucessório, ou seja, garantir que a herança do segurado seja recebida pelos beneficiários de forma mais rápida e sem burocracias.</p>
+<p> </p>
+<p>PRINCIPAIS COBERTURAS DO SEGURO DE VIDA</p>
+<hr />
+<p><strong>Morte natural:</strong><br />Esta é a cobertura básica de um seguro de vida. Ela garante que, em caso de falecimento do segurado por causas naturais, um valor pré-estabelecido será pago aos beneficiários indicados. Isso pode ajudar a cobrir despesas como funeral, dívidas e despesas do dia a dia da família.</p>
+<p><strong>Morte acidental: </strong><br />Além da cobertura para morte natural, o seguro de vida também pode oferecer cobertura para morte acidental. Isso significa que, se o segurado vier a falecer em decorrência de um acidente, a indenização será ainda maior.</p>
+<p><strong>Invalidez total ou parcial por acidente: </strong><br />Em caso de invalidez decorrente de um acidente, o segurado pode receber uma indenização que ajudará a cobrir despesas com tratamentos médicos e reabilitação, além de auxiliar no sustento da família.</p>
+<p><strong>Invalidez total ou parcial por doença: </strong><br />Assim como na cobertura por acidente, o seguro de vida também pode oferecer cobertura para invalidez decorrente de doenças. Essa cobertura é importante pois, em alguns casos, uma doença pode deixar o segurado incapaz de trabalhar e gerar gastos extras para a família.</p>
+<p><strong>Doenças graves: </strong><br />Algumas seguradoras oferecem cobertura específica para doenças graves, como câncer, infarto e AVC. Nesses casos, o segurado pode receber uma indenização que ajudará a cobrir despesas médicas, além de auxiliar no sustento da família.</p>
+<p><strong>Diárias por incapacidade temporária: </strong><br />Em caso de afastamento temporário do trabalho por motivo de doença ou acidente, o segurado pode receber diárias que ajudarão a cobrir despesas do dia a dia.</p>
+<p><strong>Renda por incapacidade permanente: </strong><br />Se o segurado ficar permanentemente incapacitado para o trabalho em decorrência de doença ou acidente, ele pode receber uma renda mensal que auxiliará no sustento da família.</p>
+<p><strong>Renda por invalidez: </strong><br />Assim como na cobertura por incapacidade permanente, o segurado pode receber uma renda mensal em caso de invalidez.</p>
+<p><strong>Despesas médicas, hospitalares e odontológicas: </strong><br />Algumas seguradoras oferecem cobertura para despesas médicas, hospitalares e odontológicas, ajudando a cobrir gastos com tratamentos.</p>
+<p><strong>Assistência funeral: </strong><br />Em caso de falecimento do segurado, a seguradora pode oferecer assistência para a organização do funeral.</p>
+<p><strong>Doenças preexistentes: </strong><br />Algumas seguradoras podem oferecer cobertura para doenças preexistentes, desde que o segurado informe previamente sobre sua condição.</p>
+<p><strong>Cobertura para cônjuge ou filhos: </strong><br />Além da cobertura para o próprio segurado, é possível contratar um seguro que também ofereça cobertura para o cônjuge e/ou filhos.</p>
+<p> </p>
+<p>Além disso, vale ressaltar que o seguro de vida individual <strong>não entra em inventário</strong>, ou seja, o valor contratado é repassado diretamente aos beneficiários indicados pelo segurado, sem precisar passar por processo de partilha em caso de falecimento.</p>
+<p><span>Não espere pelo imprevisível! Garanta agora mesmo o futuro financeiro da sua família com o seguro de vida individual. Com diversas opções de cobertura e valores, é possível personalizar o seu seguro de acordo com as necessidades da sua família. </span><span>Nós somos especialistas em seguro de vida individual e estamos prontos para ajudar você a encontrar a melhor opção de proteção financeira.</span></p>
+<? include ("include/rodape.php"); ?>
